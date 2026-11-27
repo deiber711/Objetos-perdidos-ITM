@@ -43,8 +43,8 @@ El CRUD se hace presente. Corregir un registro modifica el objeto guardado en su
 
 #### Desarolladores:
 
-Deiber Aguirre Quintero
-Juan David Lopez Henao
+1. Deiber Aguirre Quintero
+2. Juan David Lopez Henao
 
 #### Aviso
 
