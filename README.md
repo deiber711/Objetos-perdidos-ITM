@@ -41,6 +41,11 @@ Objetos perdidos es un software que se hizo con la intención de automatizar el 
 
 El CRUD se hace presente. Corregir un registro modifica el objeto guardado en su nodo. Eliminar un registro erróneo retira su nodo, mientras que registrar una entrega actualiza el reporte y el hallazgo para conservar el registro. Solo puede haber una aprobación vigente por hallazgo y el programa impide eliminar registros vinculados o devueltos.
 
+#### Desarolladores:
+
+Deiber Aguirre Quintero
+Juan David Lopez Henao
+
 #### Aviso
 
 Este es un proyecto que lleva el nombre del ITM pero hay que mencionar que es de carácter académico, es decir, este no es un software que pertenezca o del que se haga uso en el ITM o su administración.
